@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log in - NavyMart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="register.html" class="switch-btn">Register</a>
+
+  <main class="card">
+    <div class="card-image" role="img" aria-label="Blue hydrangea"></div>
+
+    <section class="card-form">
+      <h1 class="title">Log in to <span class="accent">NavyMart</span></h1>
+      <p class="subtitle">Welcome back! Please enter your details.</p>
+
+      <form class="form-login" action="#" method="post">
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="johndoe@example.com" required />
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required />
+        </div>
+
+        <label class="checkbox">
+          <input type="checkbox" name="remember" />
+          <span>Remember Me</span>
+        </label>
+
+        <button type="submit" class="btn-primary">Proceed</button>
+      </form>
+
+      <div class="divider">OR</div>
+
+      <div class="social">
+        <a href="#" aria-label="Log in with Google"><img src="assets/google.png" alt="Google" /></a>
+        <a href="#" aria-label="Log in with Apple"><img src="assets/apple.png" alt="Apple" /></a>
+        <a href="#" aria-label="Log in with Facebook"><img src="assets/facebook.png" alt="Facebook" /></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="copyright">&copy; 2025 - 2026 All Rights Reserved NavyMart</footer>
+</body>
+</html>
